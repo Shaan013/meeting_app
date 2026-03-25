@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # my_quotes
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# meeting_app
+meeting management app to track you meeting and that's meke you just in time 
+>>>>>>> bf5c70de155a697f89681eb472bdfe6fe1d483be
